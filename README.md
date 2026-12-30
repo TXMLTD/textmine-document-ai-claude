@@ -4,15 +4,15 @@ Find which passage supports an answer, turn pasted CSV into rows, or check a sea
 
 ## Connect
 
-If you have the private wrapper, open its root folder in a terminal and load it for the current Claude Code session.
+To use the plugin from GitHub, clone this repository and open its folder in a terminal. Load it for the current Claude Code session.
 
 ```sh
 claude --plugin-dir .
 ```
 
-If you already installed the plugin, start a new session. When you request an operation, follow the Microsoft sign-in prompt. Check the application, region and return address on the consent screen before choosing **Allow processing**. A local callback should point to your own device at the port shown by your client. Never send a password or key in chat.
+If you already installed the plugin, start a new session. When you request an operation, follow the Microsoft sign-in prompt. Check the application and return address on the consent screen before choosing **Allow processing**. A local callback should point to your own device at the port shown by your client. Never send a password or key in chat.
 
-This package uses Sweden Central at `https://eu.documents.textmine.com/mcp`. For US processing, use a separate manual connection to `https://us.documents.textmine.com/mcp` in a client that supports Streamable HTTP and OAuth. Choose the intended connection before sharing text. Tokens are specific to one region.
+Each tool sends the selected text to TextMine for processing. Review the excerpt before you send it. You can disconnect the plugin at any time through [TextMine’s connection guide](https://documents.textmine.com/plugins).
 
 ## Try it
 
@@ -46,10 +46,10 @@ The result should have 768 dimensions.
 - Parse up to 12,000 characters of CSV. Empty strings remain empty.
 - Embed one passage of up to 4,096 characters.
 
-The free preview allows five attempts per Microsoft account in each region per UTC day, shared across clients. Each region has a total limit of 200 attempts per day. Both limits reset at 00:00 UTC. An attempt sent for processing counts even if it fails. The plugin cannot charge your Marketplace subscription, purchase credits or manage billing. Access expires after 30 days and can be revoked earlier.
+The free preview on this server allows five attempts per Microsoft account per day, shared across clients. The server accepts up to 200 attempts per day across all users. Both limits reset at 00:00 UTC. An attempt sent for processing counts even if it fails. The plugin cannot charge your Marketplace subscription, purchase credits or manage billing. Access expires after 30 days and can be revoked earlier.
 
 ## Privacy and help
 
-Use original or authorised non-sensitive text only. Exclude personal identifiers, credentials, financial and medical data, URLs and attachments. The regional service processes excerpts in memory and keeps access records and daily counts. Your connection does not grant access to the paid Document AI API. Your client controls its own history. If a request fails, share the operation and error code with support, without the input or login details.
+Use original or authorised non-sensitive text only. Exclude personal identifiers, credentials, financial and medical data, URLs and attachments. TextMine processes excerpts in memory and keeps access records and daily counts. Your connection does not grant access to the paid Document AI API. Your client controls its own history. If a request fails, share the operation and error code with support, without the input or login details.
 
-[Setup and limits](https://documents.textmine.com/plugins) · [Disconnect in Europe](https://eu.documents.textmine.com/connections) · [Disconnect in the US](https://us.documents.textmine.com/connections) · [Privacy](https://documents.textmine.com/privacy) · [Terms](https://documents.textmine.com/terms) · [Support](https://documents.textmine.com/support)
+[Setup and limits](https://documents.textmine.com/plugins) · [Privacy](https://documents.textmine.com/privacy) · [Terms](https://documents.textmine.com/terms) · [Support](https://documents.textmine.com/support)
