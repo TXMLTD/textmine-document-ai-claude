@@ -1,18 +1,12 @@
 # TextMine Document AI
 
-Find which passage supports an answer, turn pasted CSV into rows, or check a search embedding. This plugin uses the standalone TextMine Document AI service. Each call works on a small selection you provide. It cannot open a TextMine workspace, Vault, DataCase, repository or local file.
+Find which passage supports an answer, turn pasted CSV into rows, or check a search embedding. This plugin uses the standalone TextMine Document AI service. You choose the text for each request. It cannot open a TextMine workspace, Vault, DataCase, repository or local file.
 
-## Connect
+## How it works
 
-To use the plugin from GitHub, clone this repository and open its folder in a terminal. Load it for the current Claude Code session.
+Sign in with Microsoft when you first use a tool. Review the application and return address before choosing **Allow processing**. Keep sign-in details out of chat.
 
-```sh
-claude --plugin-dir .
-```
-
-If you already installed the plugin, start a new session. When you request an operation, follow the Microsoft sign-in prompt. Check the application and return address on the consent screen before choosing **Allow processing**. A local callback should point to your own device at the port shown by your client. Never send a password or key in chat.
-
-Each tool sends the selected text to TextMine for processing. Review the excerpt before you send it. You can disconnect the plugin at any time through [TextMine’s connection guide](https://documents.textmine.com/plugins).
+Each tool sends your selected text to TextMine for processing. Review the excerpt before sharing it. You can revoke access at any time through the [connection guide](https://documents.textmine.com/plugins).
 
 ## Try it
 
