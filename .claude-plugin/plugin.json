@@ -1,6 +1,6 @@
 {
   "name": "textmine-document-ai",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Find the passage that answers a question, preserve blank cells in pasted CSV, or create a search embedding. Sign in with Microsoft to send selected non-sensitive text to TextMine Document AI. The plugin cannot open local files or access your TextMine workspace.",
   "author": {
     "name": "TextMine",
