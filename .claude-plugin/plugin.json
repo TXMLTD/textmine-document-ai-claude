@@ -15,6 +15,7 @@
     "CSV",
     "tables"
   ],
+  "displayName": "TextMine Document AI",
   "license": "UNLICENSED",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://documents.textmine.com/plugins",
