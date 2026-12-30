@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "textmine-document-ai": {
+      "type": "http",
+      "url": "https://eu.documents.textmine.com/mcp"
+    }
+  }
+}
