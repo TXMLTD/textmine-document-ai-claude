@@ -1,7 +1,7 @@
 {
   "name": "textmine-document-ai",
-  "version": "0.1.0",
-  "description": "Find which passage supports an answer, preserve empty cells in pasted CSV and create search embeddings from short text. TextMine Document AI processes only the data you select. Sign in with Microsoft to connect to Sweden Central. The standalone tools cannot open local files or read a TextMine workspace. Use non-sensitive excerpts only.",
+  "version": "0.1.1",
+  "description": "Find the passage that answers a question, preserve blank cells in pasted CSV, or create a search embedding. Sign in with Microsoft to send selected non-sensitive text to TextMine Document AI. The plugin cannot open local files or access your TextMine workspace.",
   "author": {
     "name": "TextMine",
     "url": "https://textmine.com",
