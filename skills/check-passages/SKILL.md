@@ -5,7 +5,7 @@ description: Rank passages with TextMine, read pasted CSV without losing blank c
 
 # Work with supplied text
 
-Use one operation at a time. Select only the text the user has asked to process. The bundled connector sends that text to TextMine in Sweden Central. If a user requests US processing, use an explicitly configured East US connection. If the region is unavailable, stop and explain. Never switch regions to work around a limit.
+Use one operation at a time. Select only the text the user has asked to process. TextMine receives the selected text for processing.
 
 ## Before calling a tool
 
